@@ -14528,6 +14528,46 @@
       "in_stock": true,
       "scraped_at": "2026-12-06T21:03:25.602613+00:00",
       "raw_payload": "{}"
+    },
+    {
+      "id": 1795,
+      "product_id": 1,
+      "price": 185.0,
+      "in_stock": true,
+      "scraped_at": "2026-12-07T04:26:14.815065+00:00",
+      "raw_payload": "{\"url\": \"https://www.tecovas.com/products/the-monterrey?color=granite-suede\", \"title\": \"The Monterrey Men's Loafer - Granite suede | Tecovas\", \"price_text\": \"Price:\\n\\n$185\", \"size\": \"7.5\", \"width\": \"D-Average\", \"width_aria_label\": \"Select the D-Average option\"}"
+    },
+    {
+      "id": 1796,
+      "product_id": 3,
+      "price": 44.9,
+      "in_stock": true,
+      "scraped_at": "2026-12-07T04:26:20.518127+00:00",
+      "raw_payload": "{}"
+    },
+    {
+      "id": 1797,
+      "product_id": 5,
+      "price": 42.0,
+      "in_stock": true,
+      "scraped_at": "2026-12-07T04:26:24.364400+00:00",
+      "raw_payload": "{}"
+    },
+    {
+      "id": 1798,
+      "product_id": 6,
+      "price": 42.0,
+      "in_stock": true,
+      "scraped_at": "2026-12-07T04:26:28.400410+00:00",
+      "raw_payload": "{}"
+    },
+    {
+      "id": 1799,
+      "product_id": 7,
+      "price": 46.0,
+      "in_stock": true,
+      "scraped_at": "2026-12-07T04:26:35.306806+00:00",
+      "raw_payload": "{}"
     }
   ]
 }
