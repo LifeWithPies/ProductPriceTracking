@@ -15192,6 +15192,38 @@
       "in_stock": true,
       "scraped_at": "2026-12-16T21:30:31.575858+00:00",
       "raw_payload": "{}"
+    },
+    {
+      "id": 1878,
+      "product_id": 3,
+      "price": 44.9,
+      "in_stock": true,
+      "scraped_at": "2026-12-17T03:26:50.847097+00:00",
+      "raw_payload": "{}"
+    },
+    {
+      "id": 1879,
+      "product_id": 5,
+      "price": 42.0,
+      "in_stock": true,
+      "scraped_at": "2026-12-17T03:26:56.275472+00:00",
+      "raw_payload": "{}"
+    },
+    {
+      "id": 1880,
+      "product_id": 6,
+      "price": 42.0,
+      "in_stock": true,
+      "scraped_at": "2026-12-17T03:27:01.390162+00:00",
+      "raw_payload": "{}"
+    },
+    {
+      "id": 1881,
+      "product_id": 7,
+      "price": 46.0,
+      "in_stock": true,
+      "scraped_at": "2026-12-17T03:27:07.982803+00:00",
+      "raw_payload": "{}"
     }
   ]
 }
